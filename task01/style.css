@@ -30,8 +30,7 @@ body {
         transition: .05s;
 
         &:active {
-            width: 180px;
-            height: 180px;
+            scale: .9;
         }
     }
 }
