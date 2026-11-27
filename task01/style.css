@@ -36,12 +36,6 @@ body {
     }
 }
 
-.light {
-    --background-color: #fbfbfb;
-    --text-color: #1a1a1a;
-    --button-color: #e076cf;
-}
-
 .dark {
     --background-color: #1a1a1a;
     --text-color: #fbfbfb;
