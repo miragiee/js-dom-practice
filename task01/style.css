@@ -1,0 +1,49 @@
+:root {
+    --background-color: #fbfbfb;
+    --text-color: #1a1a1a;
+    --button-color: #e076cf;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+
+    display: flex;
+    flex: row;
+
+    height: 90vh;
+
+    justify-content: center;
+    align-items: center;
+
+    .switch {
+        background-color: var(--button-color);
+        color: var(--text-color);
+
+        width: 200px;
+        height: 200px;
+        border-radius: 10em;
+        border: none;
+
+        cursor: pointer;
+
+        transition: .05s;
+
+        &:active {
+            width: 180px;
+            height: 180px;
+        }
+    }
+}
+
+.light {
+    --background-color: #fbfbfb;
+    --text-color: #1a1a1a;
+    --button-color: #e076cf;
+}
+
+.dark {
+    --background-color: #1a1a1a;
+    --text-color: #fbfbfb;
+    --button-color: #962d84;
+}
